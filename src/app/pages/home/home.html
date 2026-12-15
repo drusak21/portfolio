@@ -37,6 +37,15 @@
 <section id="about" class="section">
   <div class="container about">
     <div class="about__head" appReveal>
+      <figure class="portrait">
+        <img
+          src="images/dorian.jpg"
+          [alt]="profile.name"
+          width="400"
+          height="400"
+          decoding="async"
+        />
+      </figure>
       <p class="eyebrow">{{ i18n.t('about.eyebrow') }}</p>
       <h2 class="section-title">{{ i18n.t('about.title') }}</h2>
     </div>
