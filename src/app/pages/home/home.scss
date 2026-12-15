@@ -167,7 +167,7 @@
 .portrait {
   position: relative;
   margin: 0 0 32px;
-  width: clamp(148px, 16vw, 196px);
+  width: clamp(160px, 18vw, 232px);
   aspect-ratio: 1;
   border-radius: 50%;
   padding: 3px;
@@ -179,7 +179,7 @@
     inset: -18%;
     z-index: -1;
     border-radius: 50%;
-    background: radial-gradient(circle, rgba(255, 107, 26, 0.18), transparent 65%);
+    background: radial-gradient(circle, rgba(255, 107, 26, 0.24), transparent 65%);
     pointer-events: none;
   }
 
