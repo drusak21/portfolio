@@ -6,11 +6,7 @@
   </div>
 
   <div class="container hero__inner">
-    <p class="status" appReveal>
-      <span class="status__dot"></span>{{ i18n.t('hero.status') }}
-    </p>
-
-    <h1 class="hero__title" appReveal [revealDelay]="80">
+    <h1 class="hero__title" appReveal>
       <span class="hero__greet">{{ i18n.t('hero.greeting') }}</span>
       {{ profile.name }}<span class="accent">.</span>
     </h1>

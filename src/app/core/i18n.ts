@@ -20,7 +20,6 @@ const UI = {
   'nav.menu': { en: 'Open menu', hr: 'Otvori izbornik' },
   'nav.lang': { en: 'Switch language', hr: 'Promijeni jezik' },
 
-  'hero.status': { en: 'Open to new opportunities', hr: 'Otvoren za nove prilike' },
   'hero.greeting': { en: "Hi, I'm", hr: 'Bok, ja sam' },
   'hero.title': { en: 'Software Developer', hr: 'Software Developer' },
   'hero.lead': {
@@ -78,8 +77,8 @@ const UI = {
   'contact.eyebrow': { en: 'Contact', hr: 'Kontakt' },
   'contact.title': { en: "Let's build something together.", hr: 'Napravimo nešto zajedno.' },
   'contact.lead': {
-    en: "I'm open to junior and mid-level developer roles. The fastest way to reach me is email.",
-    hr: 'Otvoren sam za developerske pozicije. Najbrže ćete me dobiti emailom.',
+    en: 'Have a project, a question or just want to connect? The fastest way to reach me is email.',
+    hr: 'Imate projekt, pitanje ili se samo želite povezati? Najbrže ćete me dobiti emailom.',
   },
   'contact.copy': { en: 'Copy', hr: 'Kopiraj' },
   'contact.copied': { en: 'Copied!', hr: 'Kopirano!' },
