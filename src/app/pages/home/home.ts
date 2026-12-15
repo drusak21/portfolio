@@ -2,7 +2,7 @@ import { Component, DestroyRef, ElementRef, afterNextRender, inject, signal, vie
 import { RouterLink } from '@angular/router';
 import { I18n } from '../../core/i18n';
 import { Icon, IconName } from '../../core/icon';
-import { PROFILE, SKILLS } from '../../core/profile';
+import { EXPERIENCE, PROFILE, SKILLS } from '../../core/profile';
 import { RevealDirective } from '../../core/reveal.directive';
 import { FEATURED_PROJECTS, OTHER_PROJECTS } from '../../data/projects';
 
@@ -15,6 +15,7 @@ import { FEATURED_PROJECTS, OTHER_PROJECTS } from '../../data/projects';
 export class Home {
   protected readonly i18n = inject(I18n);
   protected readonly profile = PROFILE;
+  protected readonly experience = EXPERIENCE;
   protected readonly skills = SKILLS;
   protected readonly featured = FEATURED_PROJECTS;
   protected readonly others = OTHER_PROJECTS;

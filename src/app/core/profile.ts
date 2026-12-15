@@ -19,3 +19,30 @@ export const SKILLS: SkillGroup[] = [
   { key: 'skills.mobile', items: ['Kotlin', 'Android SDK', 'Android Studio', 'Firebase', 'Google Maps SDK'] },
   { key: 'skills.tools', items: ['Git', 'GitHub', 'Postman', 'Visual Studio', 'Agile / Scrum', 'Netlify'] },
 ];
+
+/** Work experience. Only role, period and technologies: no client or project details. */
+export const EXPERIENCE = {
+  company: 'Inducta',
+  role: 'Software Developer',
+  start: { en: 'Oct 2026', hr: 'Lis 2026.' },
+  stack: [
+    'C#',
+    '.NET 10',
+    '.NET Framework',
+    'ASP.NET WebForms',
+    'WCF',
+    'Entity Framework',
+    'Angular',
+    'TypeScript',
+    'PrimeNG',
+    'PostgreSQL',
+    'SQL Server',
+    'IIS',
+    'Windows Server',
+    'Azure DevOps',
+    'TeamCity',
+    'Postman',
+    'PowerShell',
+    'Git',
+  ],
+} as const;

@@ -27,6 +27,7 @@ export class Navbar {
 
   protected readonly items: NavItem[] = [
     { key: 'nav.about', fragment: 'about' },
+    { key: 'nav.experience', fragment: 'experience' },
     { key: 'nav.skills', fragment: 'skills' },
     { key: 'nav.projects', fragment: 'projects' },
     { key: 'nav.contact', fragment: 'contact' },

@@ -61,6 +61,35 @@
   </div>
 </section>
 
+<!-- ============ EXPERIENCE ============ -->
+<section id="experience" class="section">
+  <div class="container">
+    <div class="section-head" appReveal>
+      <p class="eyebrow">{{ i18n.t('exp.eyebrow') }}</p>
+      <h2 class="section-title">{{ i18n.t('exp.title') }}</h2>
+    </div>
+
+    <article class="card job" appReveal [revealDelay]="80">
+      <div class="job__head">
+        <div>
+          <h3 class="job__role">{{ experience.role }}</h3>
+          <p class="job__company">{{ experience.company }}</p>
+        </div>
+        <div class="job__meta">
+          <span class="job__badge"><span class="job__dot"></span>{{ i18n.t('exp.current') }}</span>
+          <span class="job__period mono">{{ i18n.pick(experience.start) }} – {{ i18n.t('exp.present') }}</span>
+        </div>
+      </div>
+      <p class="job__label">{{ i18n.t('exp.stack') }}</p>
+      <ul class="tags">
+        @for (s of experience.stack; track s) {
+          <li class="tag">{{ s }}</li>
+        }
+      </ul>
+    </article>
+  </div>
+</section>
+
 <!-- ============ SKILLS ============ -->
 <section id="skills" class="section section--alt">
   <div class="container">

@@ -14,6 +14,7 @@ const STORAGE_KEY = 'portfolio.lang';
 const UI = {
   'nav.home': { en: 'Home', hr: 'Početna' },
   'nav.about': { en: 'About', hr: 'O meni' },
+  'nav.experience': { en: 'Experience', hr: 'Iskustvo' },
   'nav.skills': { en: 'Skills', hr: 'Vještine' },
   'nav.projects': { en: 'Projects', hr: 'Projekti' },
   'nav.contact': { en: 'Contact', hr: 'Kontakt' },
@@ -43,6 +44,12 @@ const UI = {
   'about.stat.platforms': { en: 'Platforms: Web & Android', hr: 'Platforme: Web i Android' },
   'about.stat.focus': { en: 'Focus: full-stack features', hr: 'Fokus: full-stack funkcionalnosti' },
   'about.stat.team': { en: 'Team-based delivery', hr: 'Timski rad' },
+
+  'exp.eyebrow': { en: 'Experience', hr: 'Iskustvo' },
+  'exp.title': { en: 'Where I work', hr: 'Gdje radim' },
+  'exp.present': { en: 'present', hr: 'danas' },
+  'exp.current': { en: 'Current', hr: 'Trenutno' },
+  'exp.stack': { en: 'Technologies I use', hr: 'Tehnologije s kojima radim' },
 
   'skills.eyebrow': { en: 'Skills', hr: 'Vještine' },
   'skills.title': { en: 'Tools I work with', hr: 'Alati s kojima radim' },

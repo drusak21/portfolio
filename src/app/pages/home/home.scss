@@ -221,6 +221,81 @@
   }
 }
 
+/* ============ EXPERIENCE ============ */
+.job {
+  position: relative;
+  padding: clamp(24px, 3vw, 36px);
+  border-left: 2px solid var(--accent);
+
+  &__head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px 24px;
+    flex-wrap: wrap;
+  }
+
+  &__role {
+    font-family: var(--font-display);
+    font-size: clamp(1.3rem, 2.4vw, 1.6rem);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  &__company {
+    margin-top: 4px;
+    color: var(--accent);
+    font-weight: 500;
+  }
+
+  &__meta {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+  }
+
+  &__badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 0.78rem;
+    font-weight: 500;
+  }
+
+  &__dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0 3px rgba(255, 107, 26, 0.2);
+  }
+
+  &__period {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  &__label {
+    margin: 28px 0 12px;
+    color: var(--text-dim);
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+}
+
+@media (max-width: 560px) {
+  .job__meta {
+    align-items: flex-start;
+  }
+}
+
 /* ============ SKILLS ============ */
 .skills {
   display: grid;
