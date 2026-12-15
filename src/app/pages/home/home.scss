@@ -33,6 +33,30 @@
     -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 40%, #000 30%, transparent 75%);
   }
 
+  /* Mouse spotlight: --mx / --my are set from home.ts on pointer move. */
+  &__grid--lit {
+    background-image:
+      linear-gradient(rgba(255, 107, 26, 0.55) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 107, 26, 0.55) 1px, transparent 1px);
+    opacity: 0;
+    mask-image: radial-gradient(240px circle at var(--mx, 50%) var(--my, 40%), #000 0%, transparent 100%);
+    -webkit-mask-image: radial-gradient(240px circle at var(--mx, 50%) var(--my, 40%), #000 0%, transparent 100%);
+    transition: opacity 0.4s var(--ease);
+  }
+
+  &__spot {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    background: radial-gradient(480px circle at var(--mx, 50%) var(--my, 40%), rgba(255, 107, 26, 0.1), transparent 65%);
+    transition: opacity 0.4s var(--ease);
+  }
+
+  &.is-lit &__grid--lit,
+  &.is-lit &__spot {
+    opacity: 1;
+  }
+
   &__glow {
     position: absolute;
     width: min(720px, 120vw);
